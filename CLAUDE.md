@@ -54,7 +54,8 @@ The root [README.md](README.md) tracks progress. Keep its formatting consistent 
 
 - **Overview table**: one row per year, with *Participation* (main language) and *Practice* (other
   languages) links to `/<year>/<language>`.
-- **Per-year section** (newest year first): 25 rows with `Day | Name | Stars | Solutions`.
+- **Per-year section** (newest year first): one row per day (25 up to 2024, 12 from 2025 onwards) with
+  `Day | Name | Stars | Solutions`.
   - Unknown/unreleased days use `[?](https://adventofcode.com/<year>/day/<n>)`.
   - Stars use `⭐️` per completed part; only add stars the user says they earned.
   - Solutions link to the file, e.g. `[Python](/2026/python/day01.py)`, comma-separated for multiple languages.
