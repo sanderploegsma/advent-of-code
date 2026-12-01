@@ -38,13 +38,13 @@ their call, and Rule #1 still applies: don't suggest it and don't touch the puzz
 Follow the existing patterns of the year/language being worked on. Skeletons must contain **no puzzle
 logic**: placeholder return values (e.g. `-1`), an empty `EXAMPLE`, and placeholder expected values (e.g. `42`).
 
-- **Prefer the existing generator** when one exists, e.g. for 2024 Python:
+- **Prefer the existing generator** when one exists, e.g. for 2026 Python:
   ```shell
-  cd 2024/python && uv run generate.py <day> "<title>"
+  cd 2026/python && uv run generate.py <day> "<title>"
   ```
   This creates `dayNN.py`, `dayNN_test.py` and an empty `dayNN.txt` from `templates/`.
-- **Starting a new year**: model it on the most recent year's setup (currently [2024/python](2024/python):
-  `uv`, `pyproject.toml`, `.python-version`, Jinja2 `templates/`, `generate.py`, per-project `README.md`).
+- **Starting a new year**: model it on the most recent year's setup (currently [2026/python](2026/python):
+  `uv`, Ruff, ty, `pyproject.toml`, `.python-version`, Jinja2 `templates/`, `generate.py`, per-project `README.md`).
   Confirm the language and tooling with the user before creating it.
 - Never download puzzle inputs or descriptions; the user puts their own input in the `dayNN.txt` file.
 
@@ -57,17 +57,18 @@ The root [README.md](README.md) tracks progress. Keep its formatting consistent 
 - **Per-year section** (newest year first): 25 rows with `Day | Name | Stars | Solutions`.
   - Unknown/unreleased days use `[?](https://adventofcode.com/<year>/day/<n>)`.
   - Stars use `⭐️` per completed part; only add stars the user says they earned.
-  - Solutions link to the file, e.g. `[Python](/2024/python/day01.py)`, comma-separated for multiple languages.
+  - Solutions link to the file, e.g. `[Python](/2026/python/day01.py)`, comma-separated for multiple languages.
 - Puzzle titles: use the title the user gives you; don't look them up.
 
 ### 3. Tooling and environment issues
 
 Help with build tools, package managers (`uv`, Poetry, Bundler, Gradle, dotnet, Go, Mix, sbt, V, ...),
-test runners, pre-commit hooks ([.pre-commit-config.yaml](.pre-commit-config.yaml): ruff-format, v fmt,
-gofmt, whitespace/YAML checks), editor setup, CI and dependency bumps. Fixes here must not touch puzzle logic.
+test runners, pre-commit hooks ([.pre-commit-config.yaml](.pre-commit-config.yaml): ruff-format, ty (2026
+only), v fmt, gofmt, whitespace/YAML checks), editor setup, CI and dependency bumps.
+Fixes here must not touch puzzle logic.
 
 ## Conventions
 
-- Commit messages for solutions look like `2024 day 12`.
+- Commit messages for solutions look like `2026 day 12`.
 - Python formatting is done by `ruff format` (via pre-commit).
-- Run tests per project, e.g. `cd 2024/python && uv run pytest`.
+- Run tests per project, e.g. `cd 2026/python && uv run pytest`.

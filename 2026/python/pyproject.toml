@@ -1,0 +1,13 @@
+[project]
+name = "aoc_2026"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "jinja2>=3.1.6",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+    "ty>=0.0.115",
+]
