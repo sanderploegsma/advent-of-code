@@ -27,6 +27,11 @@ repos:
         language: system
         types: [file]
         files: \.v$
+      - id: gleam-format
+        name: format .gleam files
+        entry: gleam format
+        language: system
+        files: \.gleam$
       - id: gofmt
         name: format .go files
         entry: gofmt -w -l
