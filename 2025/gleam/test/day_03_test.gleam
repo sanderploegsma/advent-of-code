@@ -1,6 +1,7 @@
 import day_03
 
-const example = "
+const example =
+  "
 987654321111111
 811111111111119
 234234234234278

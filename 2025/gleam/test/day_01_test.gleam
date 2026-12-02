@@ -1,6 +1,7 @@
 import day_01
 
-const example = "
+const example =
+  "
 L68
 L30
 R48
