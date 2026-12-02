@@ -7,6 +7,7 @@ This repository contains my solutions to the yearly [Advent of Code](https://adv
 | Year | Participation          | Practice                                     |
 | ---- | ---------------------- | -------------------------------------------- |
 | 2026 | [Python](/2026/python) |                                              |
+| 2025 | [Gleam](/2025/gleam)   |                                              |
 | 2024 | [Python](/2024/python) |                                              |
 | 2023 | [Python](/2023/python) | [Ruby](/2023/ruby), [V](/2023/v)             |
 | 2022 | [C#](/2022/csharp)     | [Scala](/2022/scala), [Elixir](/2022/elixir) |
@@ -34,6 +35,23 @@ This repository contains my solutions to the yearly [Advent of Code](https://adv
 | 10  | [?](https://adventofcode.com/2026/day/10)                   |        |                                 |
 | 11  | [?](https://adventofcode.com/2026/day/11)                   |        |                                 |
 | 12  | [?](https://adventofcode.com/2026/day/12)                   |        |                                 |
+
+## 2025
+
+| Day | Name                                                   | Stars  | Solutions                             |
+| --- | ------------------------------------------------------ | ------ | ------------------------------------- |
+| 1   | [Secret Entrance](https://adventofcode.com/2025/day/1) | ⭐️⭐️ | [Gleam](/2025/gleam/src/day_01.gleam) |
+| 2   | [Gift Shop](https://adventofcode.com/2025/day/2)       | ⭐️⭐️ | [Gleam](/2025/gleam/src/day_02.gleam) |
+| 3   | [Lobby](https://adventofcode.com/2025/day/3)           | ⭐️    | [Gleam](/2025/gleam/src/day_03.gleam) |
+| 4   | [?](https://adventofcode.com/2025/day/4)               |        |                                       |
+| 5   | [?](https://adventofcode.com/2025/day/5)               |        |                                       |
+| 6   | [?](https://adventofcode.com/2025/day/6)               |        |                                       |
+| 7   | [?](https://adventofcode.com/2025/day/7)               |        |                                       |
+| 8   | [?](https://adventofcode.com/2025/day/8)               |        |                                       |
+| 9   | [?](https://adventofcode.com/2025/day/9)               |        |                                       |
+| 10  | [?](https://adventofcode.com/2025/day/10)              |        |                                       |
+| 11  | [?](https://adventofcode.com/2025/day/11)              |        |                                       |
+| 12  | [?](https://adventofcode.com/2025/day/12)              |        |                                       |
 
 ## 2024
 
