@@ -25,7 +25,7 @@ This repository contains my solutions to the yearly [Advent of Code](https://adv
 | --- | ----------------------------------------------------------- | ------ | ------------------------------- |
 | 1   | [Dusty Shed](https://adventofcode.com/2026/day/1)           | ⭐️⭐️ | [Python](/2026/python/day01.py) |
 | 2   | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐️⭐️ | [Python](/2026/python/day02.py) |
-| 3   | [?](https://adventofcode.com/2026/day/3)                    |        |                                 |
+| 3   | [Foggy Forest](https://adventofcode.com/2026/day/3)         | ⭐️⭐️ | [Python](/2026/python/day03.py) |
 | 4   | [?](https://adventofcode.com/2026/day/4)                    |        |                                 |
 | 5   | [?](https://adventofcode.com/2026/day/5)                    |        |                                 |
 | 6   | [?](https://adventofcode.com/2026/day/6)                    |        |                                 |
