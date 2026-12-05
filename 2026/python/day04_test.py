@@ -1,0 +1,50 @@
+"""
+Advent of Code 2026, Day 4: Perilous Pier.
+
+See: https://adventofcode.com/2026/day/4
+"""
+
+import io
+
+from day04 import part_one, part_two
+
+EXAMPLE_1 = """\
+rgbrgbrgbr
+?rv
+o??v???y
+??bg?v??
+??b?????
+???
+"""
+
+
+def test_part_one() -> None:
+    """
+    Test that checks if the solution for part one works on the example input.
+    """
+    assert part_one(io.StringIO(EXAMPLE_1)) == 16
+
+
+EXAMPLE_2 = """\
+rro??
+?g
+?g???
+??r?????
+??g?
+??
+yy?v?o
+???v
+b?g??
+?y??v?or
+????r?o
+??
+?????
+?r??v?r
+"""
+
+
+def test_part_two() -> None:
+    """
+    Test that checks if the solution for part two works on the example input.
+    """
+    assert part_two(io.StringIO(EXAMPLE_2)) == 16
