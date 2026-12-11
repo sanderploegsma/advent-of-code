@@ -51,7 +51,7 @@ def part_two(file: TextIO, coordinates: tuple[complex, complex, complex]) -> com
     """
     Solve part two of the puzzle.
     """
-    return -1
+    raise NotImplementedError
 
 
 def main():

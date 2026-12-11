@@ -30,7 +30,7 @@ This repository contains my solutions to the yearly [Advent of Code](https://adv
 | 5   | [Rhythmic Factory](https://adventofcode.com/2026/day/5)     | ⭐️⭐️ | [Python](/2026/python/day05.py) |
 | 6   | [Obscured Airfield](https://adventofcode.com/2026/day/6)    | ⭐️    | [Python](/2026/python/day06.py) |
 | 7   | [?](https://adventofcode.com/2026/day/7)                    |        |                                 |
-| 8   | [?](https://adventofcode.com/2026/day/8)                    |        |                                 |
+| 8   | [Word Pass](https://adventofcode.com/2026/day/8)            | ⭐️    | [Python](/2026/python/day08.py) |
 | 9   | [?](https://adventofcode.com/2026/day/9)                    |        |                                 |
 | 10  | [?](https://adventofcode.com/2026/day/10)                   |        |                                 |
 | 11  | [?](https://adventofcode.com/2026/day/11)                   |        |                                 |
